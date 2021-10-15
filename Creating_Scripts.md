@@ -35,3 +35,13 @@ or start your script while watching for changes
 ```
 $ diplo run start --watch
 ```
+
+### Running scripts without actually making a entry
+
+```
+$ diplo exec <script>
+```
+
+```
+$ diplo exec deno run -A mod.ts
+```
